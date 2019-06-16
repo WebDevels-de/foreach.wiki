@@ -33,6 +33,6 @@ Here is an example of what you get:
 This will show you the following HTML table:
 [[https://github.com/WebDevels-de/foreach/blob/master/foreach.png|alt=fe()]]
 
-If you are using bootstrap and tooltips are active, you'll also get a tooltip on hoovering the table rows.
+If you are using bootstrap and tooltips are active, you'll also get a tooltip on hovering the table rows.
 
 Have fun with this simple but effective script! It helped me a lot of times and still doing it!
